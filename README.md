@@ -2,7 +2,7 @@
 
 Base inicial para el Cardano DevX Hackathon 2026. La idea y el alcance del proyecto están en definición. La tarjeta de regalo y el control de pausa mediante Settings forman parte del ejemplo de `cardano-init`. El equipo todavía no ha desarrollado funcionalidades propias.
 
-**Equipo:** pendiente de completar cuando se confirmen los integrantes.
+El equipo **RidiaDevs** está integrado por los desarrolladores **alanviera** y **RicardoNigrelli**.
 
 Este README es provisional. Las instrucciones que siguen permiten compilar y probar la base generada.
 
